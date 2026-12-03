@@ -2,10 +2,11 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Taweeamorn|
+| **Nickname** | Beef |
+| **Student ID** | 692115016 |
 | **Section** | 701 |
+
 
 ## How to run
 
@@ -18,12 +19,16 @@ npm start        # Part D — the daily report
 
 ## My own function (Part D)
 
-_Name of your function, what it returns, and which array methods it uses._
+export function cheapestItem(menu) {
+  return menu.reduce((cheapest, item) =>
+    item.price < cheapest.price ? item : cheapest
+  );
+} This function filters the menu to find items cheapest
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: when would you use map, filter, find and reduce?_
-
+Learned how to use built-in JavaScript Array methods 
+how to use const
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I use chat gpt to explain some code , how to use array logic and how to write my own function
